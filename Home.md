@@ -2,8 +2,25 @@
 
 Within the Unity game engine in of which there are two primary approaches to creating shaders: Shadergraph, a node-based visual interface, and HLSL (High-Level Shader Language), a traditional text-based language. Understanding the performance characteristics and trade-offs between these two methods can developers determine which one to use in their projects.
 
-This comparison tries to provide an overview of the performance between the two. Here the main focus is placed on FPS within a water shader that is created using the same techniques where possible. Here, both vertex and fragment shaders are used.
+This comparison tries to provide an overview of the performance between the two. Here the main focus is placed on FPS within a water shader that is created using the same techniques where possible. Here, both vertex and fragment shaders are used. This is tested within different scenarios to see where the performance might stop being / be negligible.
 
 Both shaders are written within Unity 2022.3.21f. No post-processing is present within the both scenes to keep the measurements aimed at the shaders as much as possible.
 
-The Shadergraph shader is built by combining multiple tutorials into one shader. These being for the [coloring, normal maps and waves](https://www.youtube.com/watch?v=gRq-IdShxpU), [Refraction](https://www.youtube.com/watch?v=91XXV6WtEbQ) and [foam](https://www.youtube.com/watch?v=xJk8MKQDq2o). The source code for this project, including both shaders can be found [here](https://github.com/Jenoah/Shadergraph-HLSL-comparison).
+The Shadergraph shader is built by combining multiple tutorials into one shader. These being for the [coloring, normal maps and waves](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity) and [Refraction](https://www.youtube.com/watch?v=91XXV6WtEbQ) and [foam](https://www.youtube.com/watch?v=xJk8MKQDq2o) from [帕羅 Paro](https://www.youtube.com/@paro456). The source code for this project, including both shaders can be found [here](https://github.com/Jenoah/Shadergraph-HLSL-comparison).
+
+The evaluation proposal is as follows: _Within Unity, build a (semi-)realistic water shader, including vertex- and fragment shaders in both HLSL and ShaderGraph using the exact same techniques where possible and compare their performance._
+
+### Relevance
+Here comes the relevance of this comparison.
+
+## Test graph area 1
+_**Picture and information of graph here**_
+
+### Analysis
+_**Here show the difference between settings and such**_
+
+## Test graph area 2
+_**Picture and information of graph here**_
+
+### Analysis
+_**Here show the difference between settings and such**_
