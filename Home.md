@@ -11,7 +11,8 @@ The Shadergraph shader is built by combining multiple tutorials into one shader.
 The evaluation proposal is as follows: _Within Unity, build a (semi-)realistic water shader, including vertex- and fragment shaders in both HLSL and ShaderGraph using the exact same techniques where possible and compare their performance._
 
 ### Relevance
-Here comes the relevance of this comparison.
+Unity has introduced Shadergraph in 2017 to make shaders more accessible its users without needing to code.
+* Unity - Manual: using Shader graph. Retrieved June 14, 2024, from https://docs.unity3d.com/Manual/shader-graph.html
 
 ## Test graph area 1
 _**Picture and information of graph here**_
