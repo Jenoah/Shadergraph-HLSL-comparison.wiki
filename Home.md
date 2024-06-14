@@ -1,3 +1,5 @@
+![Preview of HLSL and Shadergraph similar shaders](https://i.ibb.co/3c4bwGf/Screenshot-2024-06-14-at-23-03-58.png)
+
 ## Description
 
 Within the Unity game engine in of which there are two primary approaches to creating shaders: Shadergraph, a node-based visual interface, and HLSL (High-Level Shader Language), a traditional text-based language. Understanding the performance characteristics and trade-offs between these two methods can developers determine which one to use in their projects.
