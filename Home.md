@@ -21,17 +21,18 @@ The source code for this project, including both shaders can be found [here](htt
 ### Testing setup
 These tests are all performed on a 2020 Mac mini with M1 chip, 16GB RAM and 8 CPU and GPU cores. This is all ran on MacOS Samona 14.5
 Unity version 2022.3.24f1 has been used with URP 14.0.10. In order to measure the performance, a Unity asset called '[Graphy](https://assetstore.unity.com/packages/tools/gui/graphy-ultimate-fps-counter-stats-monitor-debugger-105778)' has been used, which shows several performance statistics, such as FPS and hardware usage.
-No post-processing is present within the both scenes to keep the measurements aimed at the shaders as much as possible.
+No post-processing is present within the both scenes to keep the measurements aimed at the shaders as much as possible. All tests were run three times in order to get a more reliable result to draw conclusions and mitigate any outliers by external factors.
 
 ### Relevance
 Unity has introduced Shadergraph in 2017 to make shaders more accessible its users without needing to code.
 * Unity - Manual: using Shader graph. Retrieved June 14, 2024, from https://docs.unity3d.com/Manual/shader-graph.html
 
-## Test graph area 1
-
+## Test 1 - Average FPS by water mesh count
+Videogames that contain oceans often consist of multiple meshes which would allow for easier object culling. Therefore, this test compares the average FPS by the amount of said meshed.
 
 ![Chart showing average FPS by the plane mesh count](https://i.ibb.co/yVvg5d2/Chart-1-Average-FPS-by-plane-count.png)
 
+As the chart shows, both the HLSL shader and Shadergraph shader show a downward trend in average FPS the more meshes are present in the scene. What is noticeable is that shader graph shows a poorer performance all around. It starts with around 27 FPS lower than HLSL when having only one mesh present in the scene. Just like the HLSL version, the performance goes down the more meshes are present, although the Shadergraph version decreases in FPS more rapidly ending at just 131 FPS on 100 meshes in contrast to HLSLs 200 FPS on 100 meshes.
 
 _**Picture and information of graph here**_
 
