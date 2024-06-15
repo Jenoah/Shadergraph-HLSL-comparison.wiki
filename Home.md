@@ -7,12 +7,13 @@ Within the Unity game engine in of which there are two primary approaches to cre
 This comparison tries to provide an overview of the performance between the two. Here the main focus is placed on FPS within a water shader that is created using the same techniques where possible. Here, both vertex and fragment shaders are used. This is tested within different scenarios to see where the performance might stop being / be negligible.
 
 The Shadergraph shader is built by combining multiple tutorials into one shader. These being:
-* [Coloring](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
+* [Depth based colors](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
 * [Normal maps](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
 * [Vertex displaced waves](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
 * [Refraction](https://www.youtube.com/watch?v=91XXV6WtEbQ)  from [帕羅 Paro](https://www.youtube.com/@paro456).
 * [Foam](https://www.youtube.com/watch?v=xJk8MKQDq2o) from [帕羅 Paro](https://www.youtube.com/@paro456).
 * Fresnel
+
 The source code for this project, including both shaders can be found [here](https://github.com/Jenoah/Shadergraph-HLSL-comparison).
 
 The evaluation proposal is as follows: _Within Unity, build a (semi-)realistic water shader, including vertex- and fragment shaders in both HLSL and ShaderGraph using the exact same techniques where possible and compare their performance._
