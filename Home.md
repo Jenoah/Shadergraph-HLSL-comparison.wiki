@@ -6,15 +6,21 @@ Within the Unity game engine in of which there are two primary approaches to cre
 
 This comparison tries to provide an overview of the performance between the two. Here the main focus is placed on FPS within a water shader that is created using the same techniques where possible. Here, both vertex and fragment shaders are used. This is tested within different scenarios to see where the performance might stop being / be negligible.
 
-Both shaders are written within Unity 2022.3.21f. No post-processing is present within the both scenes to keep the measurements aimed at the shaders as much as possible.
-
-The Shadergraph shader is built by combining multiple tutorials into one shader. These being for the [coloring, normal maps and waves](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity) and [Refraction](https://www.youtube.com/watch?v=91XXV6WtEbQ) and [foam](https://www.youtube.com/watch?v=xJk8MKQDq2o) from [帕羅 Paro](https://www.youtube.com/@paro456). The source code for this project, including both shaders can be found [here](https://github.com/Jenoah/Shadergraph-HLSL-comparison).
+The Shadergraph shader is built by combining multiple tutorials into one shader. These being:
+* [Coloring](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
+* [Normal maps](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
+* [Vertex displaced waves](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
+* [Refraction](https://www.youtube.com/watch?v=91XXV6WtEbQ)  from [帕羅 Paro](https://www.youtube.com/@paro456).
+* [Foam](https://www.youtube.com/watch?v=xJk8MKQDq2o) from [帕羅 Paro](https://www.youtube.com/@paro456).
+* Fresnel
+The source code for this project, including both shaders can be found [here](https://github.com/Jenoah/Shadergraph-HLSL-comparison).
 
 The evaluation proposal is as follows: _Within Unity, build a (semi-)realistic water shader, including vertex- and fragment shaders in both HLSL and ShaderGraph using the exact same techniques where possible and compare their performance._
 
 ### Testing setup
 These tests are all performed on a 2020 Mac mini with M1 chip, 16GB RAM and 8 CPU and GPU cores. This is all ran on MacOS Samona 14.5
 Unity version 2022.3.24f1 has been used with URP 14.0.10. In order to measure the performance, a Unity asset called '[Graphy](https://assetstore.unity.com/packages/tools/gui/graphy-ultimate-fps-counter-stats-monitor-debugger-105778)' has been used, which shows several performance statistics, such as FPS and hardware usage.
+No post-processing is present within the both scenes to keep the measurements aimed at the shaders as much as possible.
 
 ### Relevance
 Unity has introduced Shadergraph in 2017 to make shaders more accessible its users without needing to code.
