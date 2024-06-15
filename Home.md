@@ -6,13 +6,17 @@ Within the Unity game engine in of which there are two primary approaches to cre
 
 This comparison tries to provide an overview of the performance between the two. Here the main focus is placed on FPS within a water shader that is created using the same techniques where possible. Here, both vertex and fragment shaders are used. This is tested within different scenarios to see where the performance might stop being / be negligible.
 
-The Shadergraph shader is built by combining multiple tutorials into one shader. These being:
+The ShaderGraph shader is built by combining multiple tutorials into one shader. These being:
 * [Depth based colors](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
 * [Normal maps](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
 * [Vertex displaced waves](https://www.youtube.com/watch?v=gRq-IdShxpU) from [Unity](https://www.youtube.com/@unity)
 * [Refraction](https://www.youtube.com/watch?v=91XXV6WtEbQ)  from [帕羅 Paro](https://www.youtube.com/@paro456).
 * [Foam](https://www.youtube.com/watch?v=xJk8MKQDq2o) from [帕羅 Paro](https://www.youtube.com/@paro456).
 * Fresnel
+
+The HLSL shader is mainly created by translating the ShaderGraph nodes into HLSL code. For this, several resources where used too:
+* [Fresnel](https://docs.unity3d.com/Packages/com.unity.shadergraph@6.9/manual/Fresnel-Effect-Node.html) from the [Unity Docs](https://docs.unity3d.com/Packages/com.unity.shadergraph@6.9/manual/Node-Library.html)
+* [Accessing depth maps](https://forum.unity.com/threads/screenspace-uv.1207651/) from the [Unity Forum](https://forum.unity.com)
 
 The source code for this project, including both shaders can be found [here](https://github.com/Jenoah/Shadergraph-HLSL-comparison).
 
@@ -46,4 +50,6 @@ Although the increments of vertices does impact the performance, the loss of FPS
 This concludes that the cost of vertex displacement is relatively low in both languages, especially when using HLSL.
 
 ## Conclusion
-In conclusion, HLSL shows to be more performant when it comes to FPS in both scenarios. This can be worth as a consideration when choosing the more user-friendly ShaderGraph or more performant HLSL option.
+By running these tests, it can be concluded that there are significant differences between ShaderGraph and HLSL in terms of performance. HLSL consistently outperforms ShaderGraph, with a higher average FPS in both scenarios. When more performance is required due to the number of meshes or vertices, HLSL maintains a more stable and higher FPS, whereas ShaderGraph shows a more significant decline. Depending on the nature of the shader and what its goal is, ShaderGraph is still a good option as its performance varies per task.
+
+These results can be taken into consideration whether to use the more user-friendly and accessible ShaderGraph for quick prototyping or the to choose HLSL when performance is more important.
