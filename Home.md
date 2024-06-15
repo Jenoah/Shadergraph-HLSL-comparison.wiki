@@ -16,7 +16,7 @@ The Shadergraph shader is built by combining multiple tutorials into one shader.
 
 The source code for this project, including both shaders can be found [here](https://github.com/Jenoah/Shadergraph-HLSL-comparison).
 
-The evaluation proposal is as follows: _Within Unity, build a (semi-)realistic water shader, including vertex- and fragment shaders in both HLSL and ShaderGraph using the exact same techniques where possible and compare their performance._
+**Evaluation proposal**: _Within Unity, build a (semi-)realistic water shader, including vertex- and fragment shaders in both HLSL and ShaderGraph using the exact same techniques where possible and compare their performance._
 
 ### Testing setup
 These tests are all performed on a 2020 Mac mini with M1 chip, 16GB RAM and 8 CPU and GPU cores. This is all ran on MacOS Samona 14.5
