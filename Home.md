@@ -1,4 +1,4 @@
-![Preview of HLSL and Shadergraph similar shaders](https://i.ibb.co/3c4bwGf/Screenshot-2024-06-14-at-23-03-58.png)
+![Preview of HLSL and Shadergraph similar shaders](https://i.ibb.co/hft5PdJ/Header.png)
 
 ## Description
 
@@ -28,12 +28,20 @@ Unity has introduced Shadergraph in 2017 to make shaders more accessible its use
 * Unity - Manual: using Shader graph. Retrieved June 14, 2024, from https://docs.unity3d.com/Manual/shader-graph.html
 
 ## Test graph area 1
+
+
+![Chart showing average FPS by the plane mesh count](https://i.ibb.co/yVvg5d2/Chart-1-Average-FPS-by-plane-count.png)
+
+
 _**Picture and information of graph here**_
 
 ### Analysis
 _**Here show the difference between settings and such**_
 
 ## Test graph area 2
+
+![Chart showing average FPS by vertex count of the plane mesh](https://i.ibb.co/z4k6Q7s/Chart-2-Average-FPS-by-vertex-count.png)
+
 _**Picture and information of graph here**_
 
 ### Analysis
