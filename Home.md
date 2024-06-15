@@ -32,18 +32,16 @@ Videogames that contain oceans often consist of multiple meshes which would allo
 
 ![Chart showing average FPS by the plane mesh count](https://i.ibb.co/yVvg5d2/Chart-1-Average-FPS-by-plane-count.png)
 
-As the chart shows, both the HLSL shader and Shadergraph shader show a downward trend in average FPS the more meshes are present in the scene. What is noticeable is that shader graph shows a poorer performance all around. It starts with around 27 FPS lower than HLSL when having only one mesh present in the scene. Just like the HLSL version, the performance goes down the more meshes are present, although the Shadergraph version decreases in FPS more rapidly ending at just 131 FPS on 100 meshes in contrast to HLSLs 200 FPS on 100 meshes.
+As the chart shows, both the HLSL shader and ShaderGraph shader show a downward trend in average FPS the more meshes are present in the scene. What is noticeable is that shaderGraph shows a poorer performance all around. It starts with around 27 FPS lower than HLSL when having only one mesh present in the scene. Just like the HLSL version, the performance goes down the more meshes are present, although the ShaderGraph version decreases in FPS more rapidly ending at just 131 FPS on 100 meshes in contrast to HLSLs 200 FPS on 100 meshes.
+This shows that the amount of instances does significantly impacts the performance and HLSL can provide more performance overall.
 
-_**Picture and information of graph here**_
-
-### Analysis
-_**Here show the difference between settings and such**_
-
-## Test graph area 2
+## Test 2 - Average FPS by vertex count on a single mesh
+In the shader, the waves are displaced by their vertex. This essentially means that the more vertices that are present on the mesh, the higher detail waves with smoother edges are possible. This test increases the vertex count on a single mesh in order to measure the performance difference by each subdivision level of the mesh.
 
 ![Chart showing average FPS by vertex count of the plane mesh](https://i.ibb.co/z4k6Q7s/Chart-2-Average-FPS-by-vertex-count.png)
 
-_**Picture and information of graph here**_
+Although the increments of vertices does impact the performance, the loss of FPS is proportional to the subdivision count of the mesh. Both shaders show a slight decrease in FPS with only 2 FPS on HLSL and up to 21 FPS on ShaderGraph. Notice how ShaderGraph more suddenly drops in performance the more vertices are present, especially between the second-to-last and last metric with 15 FPS on average. This bigger drop is not present in the HLSL version where the difference in FPS between 4 and 4225 vertices is neglectable.
+This concludes that the cost of vertex displacement is relatively low in both languages, especially when using HLSL
 
-### Analysis
-_**Here show the difference between settings and such**_
+## Conclusion
+In conclusion, HLSL shows to be more performant when it comes to FPS in both scenarios. This can be worth as a consideration when choosing the more user-friendly ShaderGraph or more performant HLSL option.
